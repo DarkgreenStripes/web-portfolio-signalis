@@ -1,6 +1,6 @@
 # web-portfolio-signalis
 
-Sitio web fan sobre el juego [SIGNALIS](https://store.steampowered.com/app/1784800/SIGNALIS/), construido con HTML, CSS y JavaScript vanilla.
+Sitio web fan sobre el juego [SIGNALIS](https://store.steampowered.com/app/1262350/SIGNALIS/), construido con HTML, CSS y JavaScript vanilla.
 
 ## Features
 
